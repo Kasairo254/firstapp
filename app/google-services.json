@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "434360892457",
+    "project_id": "deepseekapp-65ec8",
+    "storage_bucket": "deepseekapp-65ec8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:434360892457:android:36e85dc2c6c3170f237038",
+        "android_client_info": {
+          "package_name": "com.deepseek.firstapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVtmkKHG1J5SeKubBEr26GiutavNpU2is"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
